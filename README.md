@@ -119,4 +119,4 @@ If you would like to contribute in any way, such as adding a badge, please make 
 
 ## License 
 
-© **2026** - mdbadges-cli is licensed under the [MIT License](LICENSE).
+© **2027** - mdbadges-cli is licensed under the [MIT License](LICENSE).

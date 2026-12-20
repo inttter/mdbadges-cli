@@ -39,6 +39,7 @@ const badges = {
         'mistral-ai': '[![Mistral AI](https://img.shields.io/badge/Mistral%20AI-FA520F?logo=mistral-ai&logoColor=fff)](#) ',
         'no-ai': '[![No AI](https://custom-icon-badges.demolab.com/badge/No%20AI-2f2f2f?logo=non-ai&logoColor=white)](#) ',
         'ollama': '[![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000)](#) ',
+        'opencode': '[![OpenCode](https://img.shields.io/badge/OpenCode-000?logo=opencode&logoColor=fff)](#) ',
         'perplexity': '[![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?logo=perplexity&logoColor=fff)](#) ',
         'qwen': '[![Qwen](https://custom-icon-badges.demolab.com/badge/Qwen-605CEC?logo=qwen&logoColor=fff)](#) ',
         'v0': '[![v0](https://img.shields.io/badge/v0-000?logo=v0&logoColor=fff)](#) ',
@@ -110,6 +111,7 @@ const badges = {
         'render': '[![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000)](#) ',
         'sap': '[![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=fff)](#) ',
         'scaleway': '[![Scaleway](https://img.shields.io/badge/Scaleway-8D40EE?logo=Scaleway&logoColor=white)](#) ',
+        'stackit': '[![STACKIT](https://custom-icon-badges.demolab.com/badge/STACKIT-000000?logo=stackit&logoColor=white)](#) ',
         'terraform': '[![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)](#) ',
         'vercel': '[![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white)](#) '
     },
@@ -130,6 +132,7 @@ const badges = {
         'eclipse': '[![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) ',
         'emacs': '[![Emacs](https://img.shields.io/badge/Emacs-%237F5AB6.svg?&logo=gnu-emacs&logoColor=white)](#) ',
         'gitpod': '[![Gitpod](https://img.shields.io/badge/Gitpod-FFAE33?logo=gitpod&logoColor=fff)](#) ',
+        'google-antigravity': '[![Google Antigravity](https://custom-icon-badges.demolab.com/badge/Google%20Antigravity-3583EE?logo=google-antigravity&logoColor=fff)](#) ',
         'helix': '[![Helix](https://img.shields.io/badge/Helix-706bc8?logo=helix&logoColor=fff)](#) ',
         'intellij-idea': '[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) ',
         'netbeans-ide': '[![NetBeans IDE](https://img.shields.io/badge/NetBeans%20IDE-1B6AC6.svg?logo=apache-netbeans-ide&logoColor=white)](#) ',
@@ -164,6 +167,7 @@ const badges = {
         'jira': '[![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff)](#) ',
         'linear': '[![Linear](https://img.shields.io/badge/Linear-5E6AD2?logo=linear&logoColor=fff)](#) ',
         'miro': '[![Miro](https://img.shields.io/badge/Miro-050038?logo=miro&logoColor=fff)](#) ',
+        'redmine': '[![Redmine](https://img.shields.io/badge/Redmine-B32024?logo=redmine&logoColor=fff)](#) ',
         'slack': '[![Slack](https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff)](#) ',
         'transifex': '[![Transifex](https://img.shields.io/badge/Transifex-0064AB?logo=transifex&logoColor=fff)](#) ',
         'trello': '[![Trello](https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=fff)](#) ',
@@ -250,6 +254,10 @@ const badges = {
         'storybook': '[![Storybook](https://img.shields.io/badge/Storybook-FF4785?logo=storybook)](#) ',
         'unsplash': '[![Unsplash](https://img.shields.io/badge/Unsplash-000000?logo=Unsplash&logoColor=white)](#) ',
     },
+    'desktop-environment': { 
+        'hyprland': '[![Hyprland](https://img.shields.io/badge/Hyprland-58ffff?logo=Hyprland&logoColor=333333)](#) ',
+        'kde-plasma': '[![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff)](#) ',
+    },
     'documentation': {
         'confluence': '[![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)](#) ',
         'docsify': '[![Docsify](https://img.shields.io/badge/Docsify-2ECE53?logo=docsify&logoColor=fff)](#) ',
@@ -321,6 +329,7 @@ const badges = {
         'express': '[![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB)](#) ',
         'fastify': '[![Fastify](https://img.shields.io/badge/-Fastify-000000?style=flat&logo=fastify&logoColor=white)](#) ',
         'fastapi': '[![FastAPI](https://img.shields.io/badge/FastAPI-009485.svg?logo=fastapi&logoColor=white)](#)',
+        'filament': '[![Filament](https://img.shields.io/badge/Filament-FDAE4B?logo=filament&logoColor=fff)](#) ',
         'flask': '[![Flask](https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff)](#) ',
         'foundry': '[![Foundry](https://custom-icon-badges.demolab.com/badge/Foundry-000?logo=foundry&logoColor=fff)](#) ',
         'framework7': '[![Framework7](https://img.shields.io/badge/Framework7-white?logo=framework7&logoColor=red)](#) ',
@@ -343,6 +352,7 @@ const badges = {
         'langchain': '[![LangChain](https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white)](#) ',
         'laravel': '[![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](#) ',
         'less': '[![Less](https://img.shields.io/badge/Less-1D365D?logo=less&logoColor=fff)](#) ',
+        'livewire': '[![Livewire](https://img.shields.io/badge/Livewire-4E56A6?logo=livewire&logoColor=fff)](#) ',
         'lit': '[![Lit](https://img.shields.io/badge/Lit-4C64FF?logo=Lit&logoColor=white)](#) ',
         'marko': '[![Marko](https://img.shields.io/badge/Marko-202124?logo=Marko&logoColor=FF5467)](#) ',
         'mlx': '[![MLX](https://custom-icon-badges.demolab.com/badge/MLX-151E29?logo=mlx&logoColor=fff)](#) ',
@@ -383,6 +393,7 @@ const badges = {
         'spring-boot': '[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#) ',
         'spring-security': '[![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity&logoColor=fff)](#) ',
         'strapi': '[![Strapi](https://img.shields.io/badge/Strapi-%232E7EEA.svg?logo=strapi&logoColor=white)](#) ',
+        'streamlit': '[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=fff)](#) ',
         'styled-components': '[![styled-components](https://img.shields.io/badge/styled--components-DB7093?logo=styledcomponents&logoColor=fff)](#) ',
         'symfony': '[![Symfony](https://img.shields.io/badge/Symfony-black?logo=symfony)](#) ',
         'svelte': '[![Svelte](https://img.shields.io/badge/Svelte-%23f1413d.svg?logo=svelte&logoColor=white)](#) ',
@@ -438,6 +449,11 @@ const badges = {
         'topcoder': '[![Topcoder](https://img.shields.io/badge/Topcoder-29A7DF?logo=topcoder&logoColor=fff)](#) ',
         'upwork': '[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?logo=upwork&logoColor=fff)](#) '
     },
+    'microcontroller': {
+        'arduino': '[![Arduino](https://img.shields.io/badge/Arduino-008184.svg?logo=arduino)](#) ',
+        'esp32': '[![ESP32](https://img.shields.io/badge/ESP32-e7352c.svg?logo=espressif&logoColor=fff)](#) ',
+        'raspberry-pi': '[![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-cd2355.svg?logo=raspberrypi)](#) ',
+    },
     'monitoring': {
         'datadog': '[![Datadog](https://img.shields.io/badge/Datadog-632CA6?logo=datadog&logoColor=fff)](#) ',
         'grafana': '[![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)](#) ',
@@ -463,7 +479,6 @@ const badges = {
         'grapheneos': '[![GrapheneOS](https://img.shields.io/badge/GrapheneOS-131313?&logo=GrapheneOS&logoColor=white)](#) ',
         'ios': '[![iOS](https://img.shields.io/badge/iOS-000000?&logo=apple&logoColor=white)](#) ',
         'kali-linux': '[![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)](#) ',
-        'kde-plasma': '[![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff)](#) ',
         'lineageos' : '[![LineageOS](https://img.shields.io/badge/LineageOS-167C80?logo=lineageos&logoColor=fff)](#) ',
         'linux': '[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#) ',
         'linux-mint': '[![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?logo=linuxmint&logoColor=fff)](#) ',
@@ -472,6 +487,7 @@ const badges = {
         'mx-linux': '[![MX Linux](https://img.shields.io/badge/MX%20Linux-000?logo=mxlinux&logoColor=fff)](#) ',
         'nixos': '[![NixOS](https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=fff)](#) ',
         'nobara-linux': '[![Nobara Linux](https://img.shields.io/badge/Nobara%20Linux-000?logo=nobaralinux&logoColor=fff)](#) ',
+        'omarchy': '[![Omarchy](https://img.shields.io/badge/Omarchy-9ECE6A?logo=omarchy&logoColor=333333)](#) ',
         'openbsd': '[![OpenBSD](https://img.shields.io/badge/OpenBSD-F2CA30?logo=openbsd&logoColor=000)](#) ',
         'pop!_os': '[![Pop!_OS](https://img.shields.io/badge/Pop!__OS-48B9C7?logo=popos&logoColor=fff)](#) ',
         'qubesos': '[![QubesOS](https://img.shields.io/badge/QbesOS-3874D8?logo=qubesos&logoColor=white)](#) ',
@@ -654,6 +670,7 @@ const badges = {
         'threads': '[![Threads](https://img.shields.io/badge/Threads-000000?logo=Threads&logoColor=white)](#) ',
         'thunderbird': '[![Thunderbird](https://img.shields.io/badge/Thunderbird-0A84FF?logo=thunderbird&logoColor=white)](#) ',
         'tiktok': '[![TikTok](https://img.shields.io/badge/TikTok-black?logo=tiktok&logoColor=white)](#) ',
+        'top.gg': '[![Top.gg](https://img.shields.io/badge/Top.gg-FF3366?logo=topdotgg&logoColor=fff)](#) ',
         'tumblr': '[![Tumblr](https://img.shields.io/badge/Tumblr-36465D?logo=tumblr&logoColor=fff)](#) ',
         'twitch': '[![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](#) ',
         'viber': '[![Viber](https://img.shields.io/badge/Viber-7360F2?logo=viber&logoColor=fff)](#) ',
@@ -718,6 +735,7 @@ const badges = {
         'zsh': '[![Zsh](https://img.shields.io/badge/Zsh-F15A24?logo=zsh&logoColor=fff)](#) '
     },
     'url-shortener': {
+        'b59.link': '[![b59.link](https://custom-icon-badges.demolab.com/badge/b59.link-09C269?logo=link&logoColor=fff)](#) ',
         'bitly': '[![Bitly](https://img.shields.io/badge/Bitly-EE6123?logo=bitly&logoColor=fff)](#) ',
         'tinyurl': '[![TinyURL](https://custom-icon-badges.demolab.com/badge/TinyURL-0D7693?logo=tinyurl&logoColor=fff)](#) '
     },

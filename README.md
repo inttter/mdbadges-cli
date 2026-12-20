@@ -80,6 +80,7 @@ This section contains the categories that are currently available, with their co
 | Data Science            | `data-science`         |
 | Delivery                | `delivery`             |
 | Design                  | `design`               |
+| Desktop Environment     | `desktop-environment`  |
 | Documentation           | `documentation`        |
 | Education               | `education`            |
 | Funding                 | `funding`              |
@@ -88,6 +89,7 @@ This section contains the categories that are currently available, with their co
 | Gaming Platform         | `game-platform`        |
 | Gaming Storefront       | `game-store`           |
 | Jobs                    | `jobs`                 |
+| Microcontroller         | `microcontroller`      |
 | Monitoring              | `monitoring`           |
 | Operating System        | `os`                   |
 | ORM                     | `orm`                  |
